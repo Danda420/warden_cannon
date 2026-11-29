@@ -300,10 +300,8 @@ function renderResults(r) {
       <p class="panel-label">Estimated wait time</p>
       <div class="load-card" style="border-left-color: var(--blue);">
         <div class="time" style="font-size:24px;">${formatTicks(totalTicks)}</div>
+        <div class="stacks">±1.5 mins if using the underground/stealth variant</div>
         <div class="stacks">${totalTicks} Ticks</div>
-      </div>
-      <div class="landing-details">
-        Warden alignment: <b>${T.align}</b> &middot; Duper priming: <b>${T.prime}</b> &middot; Accel: <b>${Math.round(accelTicks)}</b>${limiting ? ` (${limiting} is the longer axis)` : ''} &middot; Warden removal: <b>${T.removal}</b> ticks
       </div>
     </div>
   `;
